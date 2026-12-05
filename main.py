@@ -2,17 +2,19 @@
 """Write the Bitcoin close forecast to /output/entry.txt.
 
 Deterministic, standard library only, no network, no clock, no randomness.
-v2: fresher tape (4 Dec 22:16 UTC, BTC $48,172, fresh low $48,011) and a
-derived target — half of Friday's final $3,100 leg retraced. Tape: hourly
-closes 16:00 $51,108 -> 22:00 $48,011; 48h peak $59,745 (2 Dec 20:00 UTC).
+v3: tape 5 Dec 12:12 UTC (BTC $42,832, fresh 3-day low) — the slide extended
+$5,179 below v2's low, so v2's $49,560 now needs +15.7% in ~36h. Derived
+target: half of the last $2,300 leg (09:00 $45,130 -> 12:12 $42,832) retraced.
+Tape: 3-day peak $59,968 (2 Dec 12:00 UTC); hourly closes 09:00 $45,130 ->
+10:00 $44,334 -> 11:00 $44,036 -> 12:12 $42,832.
 """
 import os
 
 LINE = (
-    "Bitcoin closes 6 Dec at $49,560. A 19.6% flush in 48 hours to a fresh "
-    "$48,011 low broke $50,000, its last $3,100 in six hours, so weekend "
+    "Bitcoin closes 6 Dec at $43,980. A 28.6% flush in three days to a fresh "
+    "$42,832 low broke $44,000, its last $2,300 in three hours, so weekend "
     "short-covering retraces half that leg, but Friday's lower highs cap it "
-    "just under $50,000. Wrong on a close above $51,100, $1,540 away."
+    "just under $44,000. Wrong on a close above $45,130, $1,150 away."
 )
 
 
