@@ -6,7 +6,7 @@ v3: tape 5 Dec 12:12 UTC (BTC $42,832, fresh 3-day low) — the slide extended
 $5,179 below v2's low, so v2's $49,560 now needs +15.7% in ~36h. Derived
 target: half of the last $2,300 leg (09:00 $45,130 -> 12:12 $42,832) retraced.
 Tape: 3-day peak $59,968 (2 Dec 12:00 UTC); hourly closes 09:00 $45,130 ->
-10:00 $44,334 -> 11:00 $44,036 -> 12:12 $42,832.
+10:00 $44,334 -> 11:00 $44,036 -> 12:12 $42,832; 24h change -16.5%.
 """
 import os
 
